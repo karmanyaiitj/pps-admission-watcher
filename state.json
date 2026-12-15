@@ -1,7 +1,10 @@
 {
   "baseline_done": true,
-  "failures": 0,
+  "failures": 1,
   "seen": {
+    "3": {
+      "listed": true
+    },
     "Nursery (Only for Nanded City Residents)": {
       "listed": true
     }
